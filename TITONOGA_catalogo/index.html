@@ -136,6 +136,7 @@ function iconFor(p){let s=(p.category+" "+p.name).toLowerCase();let hit=icons.fi
 function categoryImageFor(p){
  const c=(p.category||"").toLowerCase();
  if(c==="maquinas para colocar broches") return "maquina-roja%20(1).png";
+ if(c.startsWith("matrices")) return "matriz-foto.png";
  const images=[
   
   ["forrar botones","https://i.etsystatic.com/30177196/r/il/97e5bf/6745541006/il_800x800.6745541006_kci6.jpg"],
@@ -166,6 +167,7 @@ function fallbackImageFor(p){
  if(s.includes("sacabocado"))return "https://dcdn-us.mitiendanube.com/stores/004/097/568/products/c617fdeaa38c79a92cb05db7f2bad136-6ac36751fbbab120f817062292665808-1024-1024.webp";
  if(s.includes("forrar botones")||s.includes("hormilla"))return "https://coserenlinea.com.co/cdn/shop/files/D_871834-MCO75931117656_042024-O.jpg?v=1755808640";
  if((p.category||"").toLowerCase()==="maquinas para colocar broches")return "maquina-roja%20(1).png";
+ if((p.category||"").toLowerCase().startsWith("matrices"))return "matriz-foto.png";
  if(s.includes("ojal")||s.includes("broche")||s.includes("remache")||s.includes("tacha")||s.includes("atraque")||s.includes("boton vaquero"))return "https://down-my.img.susercontent.com/file/sg-11134202-7rdxd-lyw1bv5vlxvb2b";
  return "https://i.ebayimg.com/images/g/P~kAAOSwdaVjLBxZ/s-l1200.png";
 }
