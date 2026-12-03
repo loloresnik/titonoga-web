@@ -1,0 +1,18 @@
+TITONOGA — Catálogo online
+
+Abrí index.html en Chrome para usar la tienda.
+
+Incluye:
+- 181 productos del catálogo guardado
+- 17 categorías con filtros
+- Buscador por nombre y código
+- Orden por precio o nombre
+- Carrito con cantidades y subtotal
+- Envío del pedido por WhatsApp
+- Precios y unidades tal como aparecen en la lista original
+- Diseño adaptable a celular y computadora
+
+IMPORTANTE:
+Los precios de la lista original están indicados más IVA. Las hormillas se venden por gruesa (144 unidades).
+El teléfono de WhatsApp y los datos comerciales se conservaron tal como estaban en el catálogo fuente.
+Verificá disponibilidad y precios vigentes antes de publicar.
